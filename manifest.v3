@@ -13,13 +13,16 @@
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">11</value>
+  <value name="build">12</value>
   <null name="description"/>
   <value name="created_date">24-09-2025 06:55:01 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2025-10-07T14:39:35.019213861Z</value>
+  <value name="lastUpdated">2026-12-02T09:33:16.549104299Z</value>
   <value name="wmProjectId">flb4605a74d0f88e066b552a</value>
   <value name="creator">ALESSANDRO CHINNICI</value>
+  <value name="lazy_load">yes</value>
+  <value name="name">IT_AC_Demo_IWHIProject</value>
+  <null name="lazy_load_node_types"/>
 </Values>
